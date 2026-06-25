@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- SAMPLE WEBSITE CONCEPT · Watt Corporation Electrical, Ashburn VA.
+     Real, verified facts only (est. 1983, owner Bill Watt, address, phone).
+     No fabricated reviews — review section is a placeholder. -->
+<title>Watt Corporation Electrical — Ashburn, VA · Website Concept</title>
+<meta name="description" content="Sample website concept for Watt Corporation Electrical, a family-run electrical contractor serving Ashburn and Northern Virginia since 1983." />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#0f1115;--panel:#171a21;--amber:#ffc400;--amber-2:#ffb000;--ink:#f3f4f6;--muted:#9aa1ad;--line:#ffffff14}
+  *{box-sizing:border-box}html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif}
+  a{color:inherit}
+  h1,h2,h3,.disp{font-family:"Archivo Black",Impact,sans-serif;text-transform:uppercase;line-height:.98;letter-spacing:.2px}
+  .amber{color:var(--amber)}
+  .concept{background:#000;color:var(--amber);text-align:center;font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;padding:.45rem;border-bottom:1px solid #ffc40033}
+  .nav{position:sticky;top:0;z-index:30;background:rgba(15,17,21,.85);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav .in{max-width:1140px;margin:0 auto;padding:.8rem 1.2rem;display:flex;align-items:center;gap:1.2rem}
+  .brand{font-family:"Archivo Black";font-size:1.1rem;margin-right:auto;text-decoration:none}
+  .brand .b{background:var(--amber);color:#000;padding:.1rem .4rem;border-radius:4px}
+  .navlinks{display:flex;gap:1.3rem;align-items:center}
+  .navlinks a{text-decoration:none;font-weight:700;font-size:.85rem;color:var(--ink)}.navlinks a:hover{color:var(--amber)}
+  .btn{display:inline-block;font-weight:700;text-decoration:none;padding:.7rem 1.2rem;border-radius:6px;cursor:pointer;border:2px solid var(--amber)}
+  .btn-solid{background:var(--amber);color:#000}.btn-solid:hover{background:var(--amber-2)}
+  .btn-ghost{color:var(--amber);background:transparent}.btn-ghost:hover{background:var(--amber);color:#000}
+  @media(max-width:720px){.navlinks .nl{display:none}}
+  .hero{max-width:1140px;margin:0 auto;padding:4.5rem 1.2rem 3.5rem}
+  .badge{display:inline-block;border:1px solid #ffc40055;color:var(--amber);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .8rem;border-radius:999px;margin-bottom:1.3rem}
+  .hero h1{font-size:clamp(2.6rem,7vw,5rem);margin:.2rem 0}
+  .hero p.sub{max-width:48ch;color:var(--muted);font-size:1.15rem;margin:1.2rem 0 1.8rem}
+  .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+  .cred{color:var(--muted);font-size:.92rem;margin-top:1.6rem}.cred b{color:var(--ink)}
+  .strip{background:#000;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .strip .in{max-width:1140px;margin:0 auto;padding:1.6rem 1.2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+  @media(max-width:720px){.strip .in{grid-template-columns:repeat(2,1fr)}}
+  .strip .n{font-family:"Archivo Black";font-size:1.5rem;color:var(--amber)}.strip .l{color:var(--muted);font-size:.82rem;margin-top:.2rem}
+  section.band{max-width:1140px;margin:0 auto;padding:4rem 1.2rem}
+  .head h2{font-size:clamp(1.8rem,4.5vw,2.8rem)}.head p{color:var(--muted);margin:.6rem 0 0;max-width:54ch}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:2rem}
+  @media(max-width:760px){.grid{grid-template-columns:1fr 1fr}}
+  .svc{background:var(--panel);padding:1.5rem}
+  .svc .ic{width:34px;height:34px;color:var(--amber);margin-bottom:.7rem}
+  .svc h3{font-size:1rem;margin:0 0 .3rem;font-family:"DM Sans";font-weight:700;text-transform:none}
+  .svc p{margin:0;color:var(--muted);font-size:.88rem}
+  .ph{display:inline-block;color:var(--muted);border:1px dashed #ffffff33;border-radius:8px;padding:.45rem .8rem;font-size:.9rem}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem}
+  @media(max-width:760px){.quotes{grid-template-columns:1fr}}
+  .q{background:var(--panel);border:1px dashed #ffffff2e;border-radius:12px;padding:1.6rem;text-align:center}
+  .q .st{color:#5a5663;letter-spacing:3px;margin-bottom:.6rem}
+  .contact{background:var(--panel);border-top:1px solid var(--line)}
+  .contact .in{max-width:1140px;margin:0 auto;padding:4rem 1.2rem;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+  @media(max-width:760px){.contact .in{grid-template-columns:1fr}}
+  .big{font-family:"Archivo Black";font-size:1.6rem;color:var(--amber)}
+  .pitch{text-align:center;padding:4.5rem 1.2rem;border-top:1px solid var(--line);background:radial-gradient(700px 240px at 50% 0,#1c1a0e,transparent),#000}
+  .pitch h2{font-size:clamp(1.8rem,5vw,3rem)}.pitch p{color:var(--muted);max-width:46ch;margin:1rem auto 2rem}
+  footer{background:#000;text-align:center;padding:2.2rem 1.2rem;color:var(--muted);border-top:1px solid var(--line);font-size:.85rem}
+</style></head>
+<body>
+<div class="concept">Sample website concept · for demonstration only</div>
+<header class="nav"><div class="in">
+  <a href="#" class="brand"><span class="b">WATT</span> ELECTRIC</a>
+  <nav class="navlinks">
+    <a href="#services" class="nl">Services</a><a href="#why" class="nl">Why Us</a><a href="#estimate" class="nl">Estimate</a><a href="#contact" class="nl">Contact</a>
+    <a href="tel:+15714299787" class="btn btn-solid">Call</a>
+  </nav>
+</div></header>
+
+<section class="hero">
+  <span class="badge">⚡ Serving Ashburn since 1983</span>
+  <h1>Powering Ashburn<br><span class="amber">the right way.</span></h1>
+  <p class="sub">A family-run electrical contractor for homes and businesses across Ashburn and Northern Virginia. Licensed, insured, and code-perfect.</p>
+  <div class="cta">
+    <a href="tel:+15714299787" class="btn btn-solid">📞 (571) 429-9787</a>
+    <a href="#contact" class="btn btn-ghost">Request a free estimate</a>
+  </div>
+  <p class="cred">Owner-operated by <b>Bill Watt</b> · Established <b>1983</b> · Residential &amp; commercial</p>
+</section>
+
+<div class="strip"><div class="in">
+  <div><div class="n">1983</div><div class="l">Serving since</div></div>
+  <div><div class="n">40+ yrs</div><div class="l">In business</div></div>
+  <div><div class="n">Licensed</div><div class="l">&amp; insured</div></div>
+  <div><div class="n">Free</div><div class="l">Estimates</div></div>
+</div></div>
+
+<section class="band" id="services">
+  <div class="head"><h2>What we <span class="amber">do</span></h2><p>Example services — your full list and pricing go here in the finished site.</p></div>
+  <div class="grid">
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="14" y="6" width="20" height="36" rx="3"/><path d="M20 14h8M20 22h8M20 30h8"/></svg><h3>Panel upgrades</h3><p>Service &amp; breaker panel replacements.</p></div>
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M8 24h12l4-8 8 16 4-8h4"/></svg><h3>Wiring &amp; rewiring</h3><p>New circuits, repairs &amp; whole-home rewires.</p></div>
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M24 6l-8 18h7l-3 18 14-22h-8l4-14z"/></svg><h3>Lighting</h3><p>Indoor, outdoor &amp; recessed lighting.</p></div>
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="14" y="10" width="20" height="28" rx="3"/><circle cx="20" cy="22" r="1.5"/><circle cx="28" cy="22" r="1.5"/></svg><h3>Outlets &amp; switches</h3><p>Installs, upgrades &amp; GFCI safety.</p></div>
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="10" y="14" width="22" height="20" rx="3"/><path d="M32 20h6v8h-6M18 22v4"/></svg><h3>EV chargers</h3><p>Home charging station installs.</p></div>
+    <div class="svc"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="24" cy="24" r="15"/><path d="M24 16v8l6 4"/></svg><h3>Troubleshooting</h3><p>Fast diagnosis &amp; safety repairs.</p></div>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="head"><h2>Your reputation, <span class="amber">front &amp; center</span></h2><p>Your real customer reviews would be featured here in the finished site.</p></div>
+  <div class="quotes">
+    <figure class="q"><div class="st">☆☆☆☆☆</div><p class="ph">Your review here</p></figure>
+    <figure class="q"><div class="st">☆☆☆☆☆</div><p class="ph">Your review here</p></figure>
+    <figure class="q"><div class="st">☆☆☆☆☆</div><p class="ph">Your review here</p></figure>
+  </div>
+</section>
+
+<section id="estimate" style="background:#000;border-top:1px solid var(--line);padding:4rem 1.2rem">
+<div style="max-width:860px;margin:0 auto">
+  <div class="head" style="text-align:center;margin-bottom:2.5rem">
+    <h2>Ballpark <span class="amber">Estimate</span></h2>
+    <p style="color:var(--muted);margin:.6rem auto 0;max-width:52ch">Select the work you need — we'll show you a typical Northern Virginia price range. Exact quotes require an on-site visit.</p>
+  </div>
+  <div id="calc-items" style="display:grid;grid-template-columns:1fr 1fr;gap:.8rem">
+    <label class="calc-row"><input type="checkbox" data-lo="1800" data-hi="2500"><span><b>Panel Upgrade (100A → 200A)</b><br><small>$1,800 – $2,500</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="200" data-hi="350"><span><b>Add Outlet or Switch</b><br><small>$200 – $350 each</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="150" data-hi="300"><span><b>Ceiling Fan Installation</b><br><small>$150 – $300</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="500" data-hi="900"><span><b>EV Charger (Level 2)</b><br><small>$500 – $900 installed</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="800" data-hi="1600"><span><b>Recessed Lighting (6 cans)</b><br><small>$800 – $1,600</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="3500" data-hi="7000"><span><b>Generator Hook-Up</b><br><small>$3,500 – $7,000</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="400" data-hi="800"><span><b>Smoke / CO Detector Upgrade</b><br><small>$400 – $800 (whole home)</small></span></label>
+    <label class="calc-row"><input type="checkbox" data-lo="8000" data-hi="15000"><span><b>Whole-Home Rewire</b><br><small>$8,000 – $15,000</small></span></label>
+  </div>
+  <div id="calc-result" style="margin-top:2rem;padding:1.6rem 2rem;background:var(--panel);border:1px solid var(--line);border-radius:10px;display:none">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+      <div>
+        <div style="color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.3rem">Estimated range</div>
+        <div id="calc-range" style="font-family:'Archivo Black';font-size:2.2rem;color:var(--amber)"></div>
+        <div style="color:var(--muted);font-size:.82rem;margin-top:.4rem">Based on typical Northern Virginia rates · actual quote may vary</div>
+      </div>
+      <a href="tel:+15714299787" class="btn btn-solid">Get your real quote</a>
+    </div>
+  </div>
+  <div id="calc-empty" style="margin-top:1.5rem;text-align:center;color:var(--muted);font-size:.9rem">← Select services above to see a price range</div>
+</div>
+</section>
+<style>
+  .calc-row{display:flex;align-items:flex-start;gap:.85rem;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;cursor:pointer;transition:.15s}
+  .calc-row:hover{border-color:#ffc40044}
+  .calc-row input{margin-top:.15rem;accent-color:var(--amber);width:16px;height:16px;flex-shrink:0}
+  .calc-row span{font-size:.9rem;line-height:1.4;color:var(--ink)}
+  .calc-row span small{color:var(--muted)}
+  .calc-row:has(input:checked){border-color:var(--amber);background:#ffc4000d}
+  @media(max-width:640px){#calc-items{grid-template-columns:1fr}}
+</style>
+<script>
+  (function(){
+    var rows=document.querySelectorAll('#calc-items input');
+    var result=document.getElementById('calc-result');
+    var range=document.getElementById('calc-range');
+    var empty=document.getElementById('calc-empty');
+    function fmt(n){return n>=1000?'$'+(n/1000).toFixed(n%1000===0?0:1)+'k':'$'+n;}
+    function update(){
+      var lo=0,hi=0,any=false;
+      rows.forEach(function(c){if(c.checked){lo+=+c.dataset.lo;hi+=+c.dataset.hi;any=true;}});
+      if(any){result.style.display='block';empty.style.display='none';range.textContent=fmt(lo)+' – '+fmt(hi);}
+      else{result.style.display='none';empty.style.display='block';}
+    }
+    rows.forEach(function(c){c.addEventListener('change',update);});
+  })();
+</script>
+
+<section class="contact" id="contact"><div class="in">
+  <div>
+    <div class="head"><h2>Get a <span class="amber">free estimate</span></h2></div>
+    <p class="big" style="margin:1rem 0"><a href="tel:+15714299787" style="text-decoration:none">(571) 429-9787</a></p>
+    <p style="color:var(--muted)">44632 Guilford Dr, Suite 104<br>Ashburn, VA 20147</p>
+  </div>
+  <div style="display:flex;flex-direction:column;justify-content:center;gap:1rem">
+    <h3 style="font-size:1.5rem;text-transform:none">Honest work, done to code.</h3>
+    <p style="color:var(--muted);margin:0">Call for a free estimate on residential or commercial electrical work anywhere in Northern Virginia.</p>
+    <a href="tel:+15714299787" class="btn btn-solid" style="align-self:flex-start">📞 Call now</a>
+  </div>
+</div></section>
+
+<section class="pitch">
+  <h2>Like what you <span class="amber">see?</span></h2>
+  <p>This is a concept. The full site — your services, reviews, and photos — is the build. Let's make it official.</p>
+  <a href="tel:+17039275673" class="btn btn-solid">Let's build it — (703) 927-5673</a>
+</section>
+
+<footer>Watt Corporation Electrical · Ashburn, VA · Website design concept · Not affiliated with or endorsed by the business shown.</footer>
+</body></html>
